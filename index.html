@@ -15,7 +15,7 @@
             CEP 28360-000 - Bom Jesus do Itabapoana - RJ - Brasil
         </address> </p>
         <p><a href="https://integra.iff.edu.br/p/wesley-folly-volotao-de-souza" target="_blank">wesley.souza@iff.edu.br</a>, 
-        <a href="https://integra.iff.edu.br/p/ianne-lima-nogueira" target="_blank">ianne.nogueira@iff.edu.br</a>, 
+        <a href="https://integra.iff.edu.br/p/ianne-lima-nogueira" target="_blank">ianne.nogueira@iff.edu.br</a>,<br>
         <a href="mailto:anderson.silva@iff.edu.br" target="_blank">anderson.silva@iff.edu.br</a> <br></p>
 
         <p><i><b>Abstract.</b> This paper presents the IFBot, an artificial intelligence chatbot<br>
@@ -73,8 +73,8 @@
                     desenvolvido em conformidade com a Lei Geral de Proteção de Dados (LGPD),<br>
                     garantindo que as informações dos usuários sejam protegidas e que o uso da ferramenta<br>
                     esteja alinhado a práticas responsáveis. O controle de acesso e a anonimização de<br>
-                    interações são medidas adotadas para assegurar a privacidade e segurança dos usuários.<br>
-                    Dessa forma, o IFBot se destaca como uma solução tecnológica inovadora para<br>
+                    interações são medidas adotadas para assegurar a privacidade e segurança dos usuários.</p>
+                    <p>Dessa forma, o IFBot se destaca como uma solução tecnológica inovadora para<br>
                     melhorar a gestão educacional, promovendo inclusão, acessibilidade e sustentabilidade<br>
                     no ambiente acadêmico, enquanto respeita os princípios éticos e legais relacionados ao<br>
                     uso de dados.</p>
@@ -184,186 +184,196 @@
                     benefícios esperados da ferramenta, como inclusão digital, democratização da<br>
                     informação e otimização dos serviços administrativos na instituição de ensino.</p>
         </li>
-         <b><li>
-                <h2>Metodologia</h2>
-                    A metodologia adotada para o desenvolvimento do IFBot segue uma abordagem<br>
-                    sistemática, estruturada em etapas que garantem a precisão e eficiência na criação do<br>
-                    assistente virtual. O IFBot é projetado para otimizar o acesso a informações<br>
-                    institucionais, combinando técnicas de PLN e RAG.<br>
-                    <ol>
-                        5.<li> <h3>Materiais e Tecnologias</h3>
-                        A execução do projeto utiliza o uso de diversas ferramentas e tecnologias, incluindo:<br>
-                        • Linguagens de Programação: Python, que será utilizado para a manipulação de<br>
-                        dados, treinamento da IA e desenvolvimento da interface.<br>
-                        • Bibliotecas e Frameworks:<br>
-                        • Scrapy e BeautifulSoup para web scraping e extração de dados de<br>
-                        documentos públicos.<br>
-                        • NLTK e spaCy para o Processamento de Linguagem Natural (PLN).<br>
-                        • Hugging Face Transformers para implementação do modelo de RAG<br>
-                        (Retrieval-Augmented Generation).<br>
-                        • FAISS (Facebook AI Similarity Search) para indexação vetorial e<br>
-                        recuperação eficiente de informações.<br>
-                        • Flask ou FastAPI para criação da API de interação do chatbot.<br>
-                        • Banco de Dados: PostgreSQL ou MongoDB para o armazenamento e<br>
-                        recuperação dos documentos processados.<br>
-                        • Plataformas de Comunicação: Web, Telegram e WhatsApp para a interação dos<br>
-                        usuários com o chatbot.<br>
-                        5.2. Etapas da Metodologia<br>
-                        O desenvolvimento do IFBot será conduzido através de seis etapas principais, conforme<br>
-                        descrito a seguir:<br>
-                        1. Coleta e Estruturação de Dados<br>
-                        A primeira etapa envolve a coleta de dados institucionais. A extração de<br>
-                        documentos públicos será realizada utilizando técnicas de web scraping, com o<br>
-                        auxílio das bibliotecas Scrapy e BeautifulSoup. Além disso, arquivos<br>
-                        institucionais serão coletados diretamente de fontes oficiais. Os dados extraídos<br>
-                        serão estruturados em formatos padronizados (JSON, CSV) e armazenados em<br>
-                        um banco de dados adequado (PostgreSQL ou MongoDB), o que permitirá uma<br>
-                        recuperação eficiente posterior.<br>
-                        2. Processamento e Indexação das Informações<br>
-                        Após a coleta, será aplicado PLN para a segmentação e remoção de ruídos, bem<br>
-                        como para a análise semântica dos textos. Para garantir uma recuperação<br>
-                        eficiente das informações com base na similaridade semântica, será<br>
-                        implementada uma indexação vetorial utilizando FAISS. Este processo assegura<br>
-                        que as informações recuperadas sejam relevantes para as consultas realizadas<br>
-                        pelos usuários.<br>
-                        3. Treinamento do Chatbot com RAG<br>
-                        O modelo de RAG será treinado para otimizar a geração de respostas a partir da<br>
-                        recuperação de documentos relevantes. Esse modelo combinará a recuperação de<br>
-                        informações com a geração de respostas em linguagem natural, aumentando a<br>
-                        precisão e contextualização das respostas fornecidas. Haverá também a<br>
-                        realização de testes de refinamento, com ajustes nos hiperparâmetros do modelo,<br>
-                        visando aprimorar sua performance.<br>
-                        4. Desenvolvimento da Interface e Integração<br>
-                        Será desenvolvida uma interface interativa que permita aos usuários interagir<br>
-                        com o IFBot de maneira intuitiva. A comunicação entre o chatbot e os usuários<br>
-                        será viabilizada por meio da criação de uma API utilizando FastAPI ou Flask. O<br>
-                        IFBot será integrado a diversas plataformas de comunicação, como Telegram,<br>
-                        WhatsApp e o portal web da instituição, ampliando a acessibilidade ao serviço e<br>
-                        atendendo a diferentes preferências de uso dos usuários.<br>
-                        5. Testes e Validação<br>
-                        Após o desenvolvimento, o IFBot passará por uma série de testes unitários e<br>
-                        testes de desempenho para garantir a precisão das respostas fornecidas. A<br>
-                        validação será realizada com um grupo de usuários internos da instituição, que<br>
-                        fornecerão feedbacks importantes para ajustes e melhorias. Um mecanismo de<br>
-                        feedback contínuo também será implementado, permitindo que os usuários<br>
-                        reportem inconsistências ou sugiram melhorias nas respostas geradas pelo<br>
-                        chatbot.<br>
-                        6. Implantação e Monitoramento Contínuo<br>
-                         Após a fase de validação, o IFBot será disponibilizado oficialmente para toda a<br>
-                        comunidade acadêmica. Para garantir o bom desempenho contínuo do sistema,<br>
-                        será implementado um sistema de monitoramento contínuo, que avalia métricas<br>
-                        como a taxa de uso, precisão das respostas e satisfação dos usuários. Com base<br>
-                        nos dados coletados, serão realizados aprimoramentos periódicos no sistema<br>
-                        para otimizar sua eficiência e atender de forma mais eficaz às necessidades dos<br>
-                        usuários.<br>
-                        5.3. Compromisso com a Segurança e Privacidade<br>
-                        O desenvolvimento do IFBot é realizado em conformidade com a LGPD. As<br>
-                        informações dos usuários são protegidas por meio de técnicas de anonimização e<br>
-                        controle de acesso, garantindo que o uso da ferramenta esteja alinhado às melhores<br>
-                        práticas de proteção de dados.<br></li><ol>
+        <li>
+            <h2>Metodologia</h2>
+                <p>A metodologia adotada para o desenvolvimento do IFBot segue uma abordagem<br>
+                sistemática, estruturada em etapas que garantem a precisão e eficiência na criação do<br>
+                assistente virtual. O IFBot é projetado para otimizar o acesso a informações<br>
+                institucionais, combinando técnicas de PLN e RAG.</p>
+                    <h3>5.1 Materiais e Tecnologias</h3>
+                    <p>A execução do projeto utiliza o uso de diversas ferramentas e tecnologias, incluindo:</p>
+                    <ul>
+                        <li>Linguagens de Programação: Python, que será utilizado para a manipulação de<br>
+                        dados, treinamento da IA e desenvolvimento da interface.
+                        <li>Bibliotecas e Frameworks:
+                        <ul>
+                                <li> Scrapy e BeautifulSoup para web scraping e extração de dados de<br>
+                        documentos públicos.</li>
+                                <li>NLTK e spaCy para o Processamento de Linguagem Natural (PLN).</li>   
+                                <li> Hugging Face Transformers para implementação do modelo de RAG<br>
+                                (Retrieval-Augmented Generation).</li>   
+                                <li> FAISS (Facebook AI Similarity Search) para indexação vetorial e<br>
+                                recuperação eficiente de informações.</li>
+                                <li> Flask ou FastAPI para criação da API de interação do chatbot.</li>   
+                        </ul>
+                        <li> Banco de Dados: PostgreSQL ou MongoDB para o armazenamento e<br>
+                        recuperação dos documentos processados.</li>
+                        <li> Plataformas de Comunicação: Web, Telegram e WhatsApp para a interação dos<br>
+                        usuários com o chatbot.</li>
+                    </ul>
+                    <h3>5.2 Etapas da Metodologia</h3>
+                    <p>O desenvolvimento do IFBot será conduzido através de seis etapas principais, conforme<br>
+                    descrito a seguir:</p>
+                        <ol>
+                            <li>Coleta e Estruturação de Dados
+                            <p> primeira etapa envolve a coleta de dados institucionais. A extração de<br>
+                            documentos públicos será realizada utilizando técnicas de web scraping, com o<br>
+                            auxílio das bibliotecas Scrapy e BeautifulSoup. Além disso, arquivos<br>
+                            institucionais serão coletados diretamente de fontes oficiais. Os dados extraídos<br>
+                            serão estruturados em formatos padronizados (JSON, CSV) e armazenados em<br>
+                            um banco de dados adequado (PostgreSQL ou MongoDB), o que permitirá uma<br>
+                            recuperação eficiente posterior.</p>
+                            </li>
+                            <li>Processamento e Indexação das Informações
+                            <p>Após a coleta, será aplicado PLN para a segmentação e remoção de ruídos, bem<br>
+                            como para a análise semântica dos textos. Para garantir uma recuperação<br>
+                            eficiente das informações com base na similaridade semântica, será<br>
+                            implementada uma indexação vetorial utilizando FAISS. Este processo assegura<br>
+                            que as informações recuperadas sejam relevantes para as consultas realizadas<br>
+                            pelos usuários.</p>
+                            </li>
+                            <li>Treinamento do Chatbot com RAG
+                            <p>O modelo de RAG será treinado para otimizar a geração de respostas a partir da<br>
+                            recuperação de documentos relevantes. Esse modelo combinará a recuperação de<br>
+                            informações com a geração de respostas em linguagem natural, aumentando a<br>
+                            precisão e contextualização das respostas fornecidas. Haverá também a<br>
+                            realização de testes de refinamento, com ajustes nos hiperparâmetros do modelo,<br>
+                            visando aprimorar sua performance.</li>
+                            <li>Desenvolvimento da Interface e Integração
+                            <p>Será desenvolvida uma interface interativa que permita aos usuários interagir<br>
+                            com o IFBot de maneira intuitiva. A comunicação entre o chatbot e os usuários<br>
+                            será viabilizada por meio da criação de uma API utilizando FastAPI ou Flask. O<br>
+                            IFBot será integrado a diversas plataformas de comunicação, como Telegram,<br>
+                            WhatsApp e o portal web da instituição, ampliando a acessibilidade ao serviço e<br>
+                            atendendo a diferentes preferências de uso dos usuários.</p>
+                            </li>
+                            <li>Testes e Validação
+                            <p>Após o desenvolvimento, o IFBot passará por uma série de testes unitários e<br>
+                            testes de desempenho para garantir a precisão das respostas fornecidas. A<br>
+                            validação será realizada com um grupo de usuários internos da instituição, que<br>
+                            fornecerão feedbacks importantes para ajustes e melhorias. Um mecanismo de<br>
+                            feedback contínuo também será implementado, permitindo que os usuários<br>
+                            reportem inconsistências ou sugiram melhorias nas respostas geradas pelo<br>
+                            chatbot.</p>
+                            </li>
+                            <li> Implantação e Monitoramento Contínuo
+                            <p>Após a fase de validação, o IFBot será disponibilizado oficialmente para toda a<br>
+                            comunidade acadêmica. Para garantir o bom desempenho contínuo do sistema,<br>
+                            será implementado um sistema de monitoramento contínuo, que avalia métricas<br>
+                            como a taxa de uso, precisão das respostas e satisfação dos usuários. Com base<br>
+                            nos dados coletados, serão realizados aprimoramentos periódicos no sistema<br>
+                            para otimizar sua eficiência e atender de forma mais eficaz às necessidades dos<br>
+                            usuários.</p>
+                            </li>
+                        </ol>
+                    <h3>5.3.Compromisso com a Segurança e Privacidade</h3>
+                    <p> O desenvolvimento do IFBot é realizado em conformidade com a LGPD. As<br>
+                    informações dos usuários são protegidas por meio de técnicas de anonimização e<br>
+                    controle de acesso, garantindo que o uso da ferramenta esteja alinhado às melhores<br>
+                    práticas de proteção de dados.</p>
+                                    
+        <li>
+            <h2>Considerações Sociais, Éticas e Culturais</h2>
+                <p> Ó desenvolvimento e uso do IFBot têm implicações que vão além da otimização<br>
+                administrativa. Em termos sociais, o IFBot pode promover inclusão digital, permitindo<br>
+                que alunos e servidores com diferentes níveis de familiaridade tecnológica acessem<br>
+                informações institucionais de maneira prática. No entanto, é necessário garantir que a<br>
+                ferramenta seja clara e acessível, evitando exclusão digital.</p>
+                <p> No aspecto ético, o IFBot será desenvolvido em conformidade com a LGPD,<br>
+                garantindo que apenas informações públicas sejam utilizadas como base de<br>
+                conhecimento e que nenhuma interação dos usuários seja armazenada de forma<br>
+                identificável. As medidas adotadas incluem anonimização de dados e controle de<br>
+                acesso, assegurando que a privacidade dos usuários seja protegida.</p>
+                Culturalmente, o IFBot tem o potencial de transformar a forma como alunos e<br>
+                servidores interagem com o ambiente acadêmico, promovendo uma gestão mais<br>
+                moderna e acessível. No entanto, é essencial garantir que a automação não substitua<br>
+                totalmente o contato humano em situações que exijam suporte mais pessoal.</p>
+                <p> Esses cuidados reforçam o compromisso do projeto com a inclusão, segurança e<br>
+                ética na aplicação da inteligência artificial.</p>        
+        </li>
+        <li>
+            <h2>Resultados Esperados</h2>
+                <p>Com a implementação do projeto, espera-se que alunos e servidores tenham acesso<br>
+                rápido e preciso às informações institucionais por meio de interações naturais e<br>
+                intuitivas. O modelo de RAG garantirá que as respostas sejam baseadas em documentos<br>
+                oficiais, assegurando confiabilidade e atualização contínua. A integração do IFBot a<br>
+                múltiplos canais, como plataformas web e aplicativos de mensagens, permitirá uma<br>
+                ampla acessibilidade à ferramenta, facilitando o acesso à informação. Esse projeto não<br>
+                se limita a um único sistema de automação, mas também pode abrir portas para outras<br>
+                inovações tecnológicas, posicionando a instituição de maneira proativa na adoção de<br>
+                novas tecnologias.</p>
+                <p> Além de melhorar a eficiência administrativa, o IFBot promoverá benefícios<br>
+                significativos para a comunidade acadêmica. Alunos e servidores frequentemente<br>
+                enfrentam dificuldades para acessar documentos, regulamentos e orientações sobre<br>
+                procedimentos administrativos, resultando em retrabalho e sobrecarga de atendimentos<br>
+                presenciais e por e-mail. A automação proporcionada pelo IFBot contribuirá para a<br>
+                democratização da informação, promovendo a inclusão digital e facilitando o acesso<br>                    ágil às diretrizes institucionais. Ao incentivar o uso de informações digitais por meio de<br>
+                IA, o projeto também reduzirá o desperdício de recursos físicos, como papel.</p>
+                <p> Outro benefício relevante será a acessibilidade para pessoas com deficiência<br>
+                visual. O IFBot poderá ser integrado a assistentes de voz e leitores de tela, garantindo<br>
+                um atendimento mais inclusivo e permitindo que todas as partes da comunidade<br>
+                acadêmica possam usufruir de seus serviços.</p>
+                <p> O IFBot será desenvolvido como um software de código aberto, permitindo que<br>
+                outras instituições possam adaptar e reutilizar a tecnologia conforme suas necessidades.<br>
+                O código-fonte será disponibilizado sob uma licença GPL (General Public License) ou<br>
+                MIT, o que possibilitará o aprimoramento contínuo por outras equipes. A base de<br>
+                conhecimento utilizada será composta exclusivamente por documentos públicos, em<br>
+                conformidade com as normas de transparência e garantindo a segurança em relação a<br>
+                dados sensíveis ou protegidos por sigilo institucional.</p>
          </li>
          <li>
-                <h2>Considerações Sociais, Éticas e Culturais</h2>
-                        O desenvolvimento e uso do IFBot têm implicações que vão além da otimização<br>
-                        administrativa. Em termos sociais, o IFBot pode promover inclusão digital, permitindo<br>
-                        que alunos e servidores com diferentes níveis de familiaridade tecnológica acessem<br>
-                        informações institucionais de maneira prática. No entanto, é necessário garantir que a<br>
-                        ferramenta seja clara e acessível, evitando exclusão digital.<br>
-                        No aspecto ético, o IFBot será desenvolvido em conformidade com a LGPD,<br>
-                        garantindo que apenas informações públicas sejam utilizadas como base de<br>
-                        conhecimento e que nenhuma interação dos usuários seja armazenada de forma<br>
-                        identificável. As medidas adotadas incluem anonimização de dados e controle de<br>
-                        acesso, assegurando que a privacidade dos usuários seja protegida.<br>
-                        Culturalmente, o IFBot tem o potencial de transformar a forma como alunos e<br>
-                        servidores interagem com o ambiente acadêmico, promovendo uma gestão mais<br>
-                        moderna e acessível. No entanto, é essencial garantir que a automação não substitua<br>
-                        totalmente o contato humano em situações que exijam suporte mais pessoal.<br>
-                        Esses cuidados reforçam o compromisso do projeto com a inclusão, segurança e<br>
-                        ética na aplicação da inteligência artificial.<br>
+            <h2>Conclusão</h2>
+                <p>Este trabalho apresentou o desenvolvimento inicial do IFBot, um assistente virtual<br>
+                inteligente baseado em inteligência artificial e na abordagem de RAG. O IFBot é<br>
+                projetado para otimizar o acesso a informações institucionais, promovendo inclusão<br>
+                digital e democratização da informação. Ao utilizar técnicas de web scraping e análise<br>
+                de documentos públicos, o assistente virtual oferece respostas automatizadas e<br>
+                confiáveis a alunos e servidores.</p>
+                <p> Os resultados esperados incluem o aprimoramento da eficiência administrativa, a<br>
+                redução da sobrecarga de atendimentos presenciais e a promoção da acessibilidade<br>
+                digital. O compromisso com a segurança e privacidade dos dados é assegurado pela<br>
+                conformidade com a LGPD, garantindo que apenas informações públicas sejam<br>
+                utilizadas como base de conhecimento.</p>
+                <p>Além de sua aplicação imediata no atendimento institucional, o IFBot destaca-se<br>
+                como uma solução escalável, que pode ser adaptada para outras instituições<br>
+                educacionais, contribuindo para a modernização dos serviços acadêmicos e<br>
+                administrativos. Como software de código aberto, o IFBot poderá ser aprimorado<br>
+                continuamente por outras equipes, fortalecendo sua base tecnológica e garantindo a<br>
+                evolução da ferramenta.</p>
+                <p>Os próximos passos incluem o aperfeiçoamento do modelo de RAG, a expansão<br>
+                da base de conhecimento e o desenvolvimento de mecanismos avançados de segurança<br>
+                e acessibilidade. A validação com usuários reais também será fundamental para<br>
+                identificar melhorias e garantir que o IFBot atenda às necessidades da comunidade<br>
+                acadêmica.</p>
+                <p>Dessa forma, o IFBot tem o potencial de se consolidar como uma solução<br>
+                tecnológica inovadora para o atendimento acadêmico e administrativo, promovendo<br>
+                inclusão, segurança e eficiência no acesso à informação.</p>
          </li>
-         <li>
-                <h2>Resultados Esperados</h2>
-                    Com a implementação do projeto, espera-se que alunos e servidores tenham acesso<br>
-                    rápido e preciso às informações institucionais por meio de interações naturais e<br>
-                    intuitivas. O modelo de RAG garantirá que as respostas sejam baseadas em documentos<br>
-                    oficiais, assegurando confiabilidade e atualização contínua. A integração do IFBot a<br>
-                    múltiplos canais, como plataformas web e aplicativos de mensagens, permitirá uma<br>
-                    ampla acessibilidade à ferramenta, facilitando o acesso à informação. Esse projeto não<br>
-                    se limita a um único sistema de automação, mas também pode abrir portas para outras<br>
-                    inovações tecnológicas, posicionando a instituição de maneira proativa na adoção de<br>
-                    novas tecnologias.<br>
-                    Além de melhorar a eficiência administrativa, o IFBot promoverá benefícios<br>
-                    significativos para a comunidade acadêmica. Alunos e servidores frequentemente<br>
-                    enfrentam dificuldades para acessar documentos, regulamentos e orientações sobre<br>
-                    procedimentos administrativos, resultando em retrabalho e sobrecarga de atendimentos<br>
-                    presenciais e por e-mail. A automação proporcionada pelo IFBot contribuirá para a<br>
-                    democratização da informação, promovendo a inclusão digital e facilitando o acesso<br>
-                    ágil às diretrizes institucionais. Ao incentivar o uso de informações digitais por meio de<br>
-                    IA, o projeto também reduzirá o desperdício de recursos físicos, como papel.<br>
-                    Outro benefício relevante será a acessibilidade para pessoas com deficiência<br>
-                    visual. O IFBot poderá ser integrado a assistentes de voz e leitores de tela, garantindo<br>
-                    um atendimento mais inclusivo e permitindo que todas as partes da comunidade<br>
-                    acadêmica possam usufruir de seus serviços.<br>
-                    O IFBot será desenvolvido como um software de código aberto, permitindo que<br>
-                    outras instituições possam adaptar e reutilizar a tecnologia conforme suas necessidades.<br>
-                    O código-fonte será disponibilizado sob uma licença GPL (General Public License) ou<br>
-                    MIT, o que possibilitará o aprimoramento contínuo por outras equipes. A base de<br>
-                    conhecimento utilizada será composta exclusivamente por documentos públicos, em<br>
-                    conformidade com as normas de transparência e garantindo a segurança em relação a<br>
-                    dados sensíveis ou protegidos por sigilo institucional.<br>
-         </li>
-         <li>
-                <h2>Conclusão</h2>
-                    Este trabalho apresentou o desenvolvimento inicial do IFBot, um assistente virtual<br>
-                    inteligente baseado em inteligência artificial e na abordagem de RAG. O IFBot é<br>
-                    projetado para otimizar o acesso a informações institucionais, promovendo inclusão<br>
-                    digital e democratização da informação. Ao utilizar técnicas de web scraping e análise<br>
-                    de documentos públicos, o assistente virtual oferece respostas automatizadas e<br>
-                    confiáveis a alunos e servidores.<br>
-                    Os resultados esperados incluem o aprimoramento da eficiência administrativa, a<br>
-                    redução da sobrecarga de atendimentos presenciais e a promoção da acessibilidade<br>
-                    digital. O compromisso com a segurança e privacidade dos dados é assegurado pela<br>
-                    conformidade com a LGPD, garantindo que apenas informações públicas sejam<br>
-                    utilizadas como base de conhecimento.<br>
-                    Além de sua aplicação imediata no atendimento institucional, o IFBot destaca-se<br>
-                    como uma solução escalável, que pode ser adaptada para outras instituições<br>
-                    educacionais, contribuindo para a modernização dos serviços acadêmicos e<br>
-                    administrativos. Como software de código aberto, o IFBot poderá ser aprimorado<br>
-                    continuamente por outras equipes, fortalecendo sua base tecnológica e garantindo a<br>
-                    evolução da ferramenta.<br>
-                    Os próximos passos incluem o aperfeiçoamento do modelo de RAG, a expansão<br>
-                    da base de conhecimento e o desenvolvimento de mecanismos avançados de segurança<br>
-                    e acessibilidade. A validação com usuários reais também será fundamental para<br>
-                    identificar melhorias e garantir que o IFBot atenda às necessidades da comunidade<br>
-                    acadêmica.<br>
-                    Dessa forma, o IFBot tem o potencial de se consolidar como uma solução<br>
-                    tecnológica inovadora para o atendimento acadêmico e administrativo, promovendo<br>
-                    inclusão, segurança e eficiência no acesso à informação.<br>
-         </li>
-        </ol>
+    </ol>
 
-        Referências<br>
-        Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., ... and<br>
+        <h2>Referências</h2>
+        <p>Brown, T., Mann, B., Ryder, N., Subbiah, M., Kaplan, J. D., Dhariwal, P., ... and<br>
         Amodei, D. (2020) “Language Models are Few-Shot Learners”. In Advances in<br>
-        Neural Information Processing Systems, 33, pages 1877-1901.<br>
-        Chen, L., Chen, P., and Lin, Z. (2020) “Artificial Intelligence in Education: A Review”.<br>
-        In IEEE Access, 8, pages 75264–75278.<br>
-        Khder, M. A. (2021) “Web Scraping or Web Crawling: State of Art, Techniques,<br>
+        Neural Information Processing Systems, 33, pages 1877-1901.</p>
+        <p>Chen, L., Chen, P., and Lin, Z. (2020) “Artificial Intelligence in Education: A Review”.<br>
+        In IEEE Access, 8, pages 75264-75278.</p>
+        <p>Khder, M. A. (2021) “Web Scraping or Web Crawling: State of Art, Techniques,<br>
         Approaches and Application”. In International Journal of Advances in Soft<br>
-        Computing and its Applications, 13(3), pages 145–168.<br>
-        Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H.,<br>
-        Lewis, M., Yih, W.-t., Rocktäschel, T., Riedel, S., and Kiela, D. (2020) “RetrievalAugmented Generation for Knowledge-Intensive NLP Tasks”. In Advances in<br>
-        Neural Information Processing Systems, 33, pages 9459–9474.<br>
-        McAfee, A., and Brynjolfsson, E. (2017) Machine, Platform, Crowd: Harnessing Our<br>
-        Digital Future, W. W. Norton & Company.<br>
-        Russell, S. J., and Norvig, P. (2020) Artificial Intelligence: A Modern Approach (4th<br>
-        edition), Pearson.<br>
-        Winkler, R., and Söllner, M. (2018) “Unleashing the Potential of Chatbots in Education:<br>
+        Computing and its Applications, 13(3), pages 145-168.</p>
+        <p>Lewis, P., Perez, E., Piktus, A., Petroni, F., Karpukhin, V., Goyal, N., Küttler, H.,<br>
+        Lewis, M., Yih, W.-t., Rocktäschel, T., Riedel, S., and Kiela, D. (2020) “Retrieval <br>
+        Augmented Generation for Knowledge-Intensive NLP Tasks”. In Advances in<br>
+        Neural Information Processing Systems, 33, pages 9459-9474.</p>
+        <p>McAfee, A., and Brynjolfsson, E. (2017) Machine, Platform, Crowd: Harnessing Our<br>
+        Digital Future, W. W. Norton & Company.</p>
+        <p> Russell, S. J., and Norvig, P. (2020) Artificial Intelligence: A Modern Approach (4th<br>
+        edition), Pearson.</p>
+        <p>Winkler, R., and Söllner, M. (2018) “Unleashing the Potential of Chatbots in Education:<br>
         A State-of-the-Art Analysis”, In Academy of Management Proceedings, 2018(1),<br>
-        page 15903. Briarcliff Manor, NY 10510: Academy of Management.<br>
-        Zhang, J. J. Y., Følstad, A., and Bjørkli, C. A. (2021) “Organizational Factors Affecting<br>
+        page 15903. Briarcliff Manor, NY 10510: Academy of Management.</p>
+        <p>Zhang, J. J. Y., Følstad, A., and Bjørkli, C. A. (2021) “Organizational Factors Affecting<br>
         Successful Implementation of Chatbots for Customer Service”. In Journal of Internet<br>
-        Commerce, 22(7), pages 1–35.<br>
+        Commerce, 22(7), pages 1-35.</p>
 
 </body>
 </html>
